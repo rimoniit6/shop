@@ -1,0 +1,6 @@
+{
+  "name": "ShopStock",
+  "description": "Offline-first shop management app for inventory, POS sales, purchases, dues, expenses, reports, and Google Drive sync in English and Bengali.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
